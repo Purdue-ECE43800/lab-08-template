@@ -9,12 +9,9 @@ cornerstones of signal processing.
 
 1. Git clone the repository.
 
-2. Lab instructions can be found in [`lab8_instructions.pdf`](lab8_instructions.pdf), but the
-   [`lab8_report.ipynb`](lab8_report.ipynb) should be your primary reference.
+2. Open a new Terminal, run the command `jupyter notebook` and open `lab8_report.ipynb`.
 
-3. Open a new Terminal, run the command `jupyter notebook` and open `lab8_report.ipynb`.
-
-4. Complete the lab report `lab8_report.ipynb`.
+3. Complete the lab report `lab8_report.ipynb`.
 
 ## Special Instructions
 
